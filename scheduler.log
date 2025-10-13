@@ -1,0 +1,613 @@
+2025-10-13 11:20:19,796 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:20:19,796 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:20:35,762 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:20:35,762 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:22:36,901 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:22:38,420 - scheduler_manager - INFO - Rescheduled 0 active reminders
+2025-10-13 11:23:26,449 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:23:26,471 - scheduler_manager - INFO - Rescheduled 0 active reminders
+2025-10-13 11:26:21,373 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:26:21,374 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:26:39,957 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:26:41,006 - scheduler_manager - INFO - Rescheduled 0 active reminders
+2025-10-13 11:33:57,479 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:33:57,480 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:34:38,031 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:34:38,295 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 11:34:38,295 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 11:34:38,296 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 11:34:38,296 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 11:34:38,296 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 11:34:38,296 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 11:34:38,296 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 11:34:38,296 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 11:34:38,297 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 11:34:38,297 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 11:34:38,297 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 11:42:49,102 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:42:49,103 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:43:19,007 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:43:19,240 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 11:43:19,240 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 11:43:19,240 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 11:43:19,241 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 11:43:19,241 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 11:43:19,241 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 11:43:19,241 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 11:43:19,241 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 11:43:19,241 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 11:43:19,241 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 11:43:19,242 - apscheduler.scheduler - INFO - Added job "Email reminder for 64043bc0-6b37-4333-9216-ba1b8f9e6942" to job store "default"
+2025-10-13 11:43:19,242 - scheduler_manager - INFO - Scheduled reminder 64043bc0-6b37-4333-9216-ba1b8f9e6942 for 2025-10-13 11:45:00 (Job ID: reminder_64043bc0-6b37-4333-9216-ba1b8f9e6942)
+2025-10-13 11:43:19,242 - scheduler_manager - INFO - Rescheduled 6 active reminders
+2025-10-13 11:45:00,008 - apscheduler.executors.default - INFO - Running job "Email reminder for 64043bc0-6b37-4333-9216-ba1b8f9e6942 (trigger: date[2025-10-13 11:45:00 IST], next run at: 2025-10-13 11:45:00 IST)" (scheduled at 2025-10-13 11:45:00+05:30)
+2025-10-13 11:45:00,010 - apscheduler.scheduler - INFO - Removed job reminder_64043bc0-6b37-4333-9216-ba1b8f9e6942
+2025-10-13 11:45:00,011 - scheduler_manager - INFO - Executing scheduled reminder: 64043bc0-6b37-4333-9216-ba1b8f9e6942
+2025-10-13 11:45:00,018 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 11:45:00,043 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com
+2025-10-13 11:45:00,043 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com
+2025-10-13 11:45:03,858 - scheduler_manager - INFO - Email sent successfully to liblal2018@gmail.com via smtp.gmail.com:587
+2025-10-13 11:45:03,861 - scheduler_manager - INFO - Updated email statistics for smsdfinance@gmail.com
+2025-10-13 11:45:03,897 - scheduler_manager - INFO - Reminder 64043bc0-6b37-4333-9216-ba1b8f9e6942 sent successfully to liblal2018@gmail.com
+2025-10-13 11:45:03,898 - apscheduler.executors.default - INFO - Job "Email reminder for 64043bc0-6b37-4333-9216-ba1b8f9e6942 (trigger: date[2025-10-13 11:45:00 IST], next run at: 2025-10-13 11:45:00 IST)" executed successfully
+2025-10-13 11:45:03,899 - scheduler_manager - INFO - Job reminder_64043bc0-6b37-4333-9216-ba1b8f9e6942 executed successfully at 2025-10-13 11:45:03.899198
+2025-10-13 11:45:42,632 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:45:42,632 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:46:09,775 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:46:10,008 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 11:46:10,008 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 11:46:10,009 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 11:46:10,009 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 11:46:10,009 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 11:46:10,009 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 11:46:10,009 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 11:46:10,009 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 11:46:10,010 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 11:46:10,010 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 11:46:10,010 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 11:51:11,821 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:51:11,822 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:52:14,030 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:52:14,030 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:52:50,683 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:52:50,888 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 11:52:50,888 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 11:52:50,888 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 11:52:50,888 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 11:52:50,888 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 11:52:50,888 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 11:52:50,889 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 11:52:50,889 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 11:52:50,889 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 11:52:50,889 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 11:52:50,890 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 11:55:31,801 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:55:31,801 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:55:38,181 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 11:55:38,364 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 11:55:38,364 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 11:55:38,364 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 11:55:38,364 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 11:55:38,365 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 11:55:38,365 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 11:55:38,365 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 11:55:38,365 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 11:55:38,365 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 11:55:38,365 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 11:55:38,366 - apscheduler.scheduler - INFO - Added job "Email reminder for 12555751-6c49-43ed-8bcf-a331b678dcf4" to job store "default"
+2025-10-13 11:55:38,366 - scheduler_manager - INFO - Scheduled reminder 12555751-6c49-43ed-8bcf-a331b678dcf4 for 2025-10-13 12:00:00 (Job ID: reminder_12555751-6c49-43ed-8bcf-a331b678dcf4)
+2025-10-13 11:55:38,366 - scheduler_manager - INFO - Rescheduled 6 active reminders
+2025-10-13 11:57:23,026 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:57:23,027 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 11:58:01,023 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 11:58:01,024 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:00:37,345 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:00:37,346 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:01:13,582 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:01:13,834 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:01:13,835 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:01:13,835 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:01:13,835 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:01:13,835 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:01:13,835 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:01:13,835 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:01:13,836 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:01:13,836 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:01:13,836 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:01:13,837 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:04:34,910 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:04:34,911 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:05:15,942 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:05:15,943 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:05:30,633 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:05:30,828 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:05:30,828 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:05:30,828 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:05:30,828 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:05:30,828 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:05:30,828 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:05:30,829 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:05:30,829 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:05:30,829 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:05:30,829 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:05:30,830 - apscheduler.scheduler - INFO - Added job "Email reminder for da15a1e0-6cbe-47ec-aa8e-54397f862fa1" to job store "default"
+2025-10-13 12:05:30,830 - scheduler_manager - INFO - Scheduled reminder da15a1e0-6cbe-47ec-aa8e-54397f862fa1 for 2025-10-13 12:15:00 (Job ID: reminder_da15a1e0-6cbe-47ec-aa8e-54397f862fa1)
+2025-10-13 12:05:30,830 - scheduler_manager - INFO - Rescheduled 6 active reminders
+2025-10-13 12:07:22,356 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:07:22,357 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:07:25,732 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:07:25,916 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:07:25,916 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:07:25,916 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:07:25,916 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:07:25,917 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:07:25,917 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:07:25,917 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:07:25,917 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:07:25,917 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:07:25,917 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:07:25,918 - apscheduler.scheduler - INFO - Added job "Email reminder for da15a1e0-6cbe-47ec-aa8e-54397f862fa1" to job store "default"
+2025-10-13 12:07:25,918 - scheduler_manager - INFO - Scheduled reminder da15a1e0-6cbe-47ec-aa8e-54397f862fa1 for 2025-10-13 12:15:00 (Job ID: reminder_da15a1e0-6cbe-47ec-aa8e-54397f862fa1)
+2025-10-13 12:07:25,918 - scheduler_manager - INFO - Rescheduled 6 active reminders
+2025-10-13 12:09:29,512 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:09:29,512 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:11:49,616 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:11:49,617 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:12:09,013 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:12:09,195 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:12:09,195 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:12:09,196 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:12:09,196 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:12:09,196 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:12:09,196 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:12:09,196 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:12:09,196 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:12:09,197 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:12:09,197 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:12:09,197 - apscheduler.scheduler - INFO - Added job "Email reminder for da15a1e0-6cbe-47ec-aa8e-54397f862fa1" to job store "default"
+2025-10-13 12:12:09,198 - scheduler_manager - INFO - Scheduled reminder da15a1e0-6cbe-47ec-aa8e-54397f862fa1 for 2025-10-13 12:15:00 (Job ID: reminder_da15a1e0-6cbe-47ec-aa8e-54397f862fa1)
+2025-10-13 12:12:09,198 - scheduler_manager - INFO - Rescheduled 6 active reminders
+2025-10-13 12:12:50,593 - apscheduler.scheduler - INFO - Removed job reminder_da15a1e0-6cbe-47ec-aa8e-54397f862fa1
+2025-10-13 12:12:50,594 - scheduler_manager - INFO - Cancelled reminder da15a1e0-6cbe-47ec-aa8e-54397f862fa1
+2025-10-13 12:12:50,594 - apscheduler.scheduler - INFO - Added job "Email reminder for da15a1e0-6cbe-47ec-aa8e-54397f862fa1" to job store "default"
+2025-10-13 12:12:50,594 - scheduler_manager - INFO - Scheduled reminder da15a1e0-6cbe-47ec-aa8e-54397f862fa1 for 2025-10-13 12:15:00 (Job ID: reminder_da15a1e0-6cbe-47ec-aa8e-54397f862fa1)
+2025-10-13 12:14:26,794 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:14:26,794 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:15:26,986 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:15:26,987 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:15:28,292 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:15:28,557 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:15:28,557 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:15:28,557 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:15:28,557 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:15:28,557 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:15:28,557 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:15:28,558 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:15:28,558 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:15:28,558 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:15:28,558 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:15:28,559 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:15:35,208 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:15:35,209 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:17:28,125 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:17:28,126 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:17:51,612 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:17:51,612 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:18:01,327 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:18:01,328 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:18:13,891 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:18:13,891 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:18:44,914 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:18:44,914 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:19:03,232 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:19:03,232 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:19:08,223 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:19:08,404 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:19:08,404 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:19:08,404 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:19:08,404 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:19:08,405 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:19:08,405 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:19:08,405 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:19:08,405 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:19:08,405 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:19:08,405 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:19:08,406 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:23:49,792 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:23:49,792 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:24:31,063 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:24:31,063 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:24:35,278 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:24:35,278 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:26:11,590 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:26:11,592 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:26:12,914 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:26:12,953 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:26:12,953 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:26:12,954 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:26:12,954 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:26:12,954 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:26:12,954 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:26:12,954 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:26:12,954 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:26:12,955 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:26:12,955 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:26:12,956 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:27:07,846 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:27:07,847 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:27:19,046 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:27:19,047 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:28:04,270 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:28:04,272 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:28:09,286 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:28:09,497 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:28:09,497 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:28:09,497 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:28:09,497 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:28:09,497 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:28:09,497 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:28:09,498 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:28:09,498 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:28:09,498 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:28:09,498 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:28:09,499 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:30:25,019 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:30:25,020 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:30:31,356 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:30:31,357 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:30:31,367 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:30:31,413 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:30:31,413 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:30:31,413 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:30:31,413 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:30:31,414 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:30:31,414 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:30:31,414 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:30:31,414 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:30:31,415 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:30:31,415 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:30:31,416 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:30:42,877 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:30:42,878 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:34:17,934 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:34:17,935 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:34:43,401 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:34:43,421 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:34:43,421 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:34:43,421 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:34:43,421 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:34:43,422 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:34:43,422 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:34:43,422 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:34:43,422 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:34:43,423 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:34:43,423 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:34:43,424 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:37:38,203 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:37:38,204 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:37:43,049 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:37:43,071 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:37:43,072 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:37:43,072 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:37:43,072 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:37:43,073 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:37:43,073 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:37:43,075 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:37:43,075 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:37:43,081 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:37:43,082 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:37:43,089 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:38:20,282 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:38:20,282 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:39:20,458 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:39:20,458 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:39:29,932 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:39:29,933 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:39:38,778 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:39:38,822 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:39:38,823 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:39:38,824 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:39:38,824 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:39:38,825 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:39:38,825 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:39:38,825 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:39:38,825 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:39:38,826 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:39:38,826 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:39:38,827 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:39:49,579 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:39:49,579 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:40:38,505 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:40:38,506 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:40:43,969 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:40:43,971 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:41:13,097 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:41:13,097 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:42:13,041 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:42:13,096 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:42:13,096 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:42:13,097 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:42:13,097 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:42:13,097 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:42:13,097 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:42:13,098 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:42:13,098 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:42:13,098 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:42:13,098 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:42:13,100 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:45:15,895 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:45:15,895 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:47:07,579 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:47:07,639 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:47:07,639 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:47:07,641 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:47:07,641 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:47:07,641 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:47:07,641 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:47:07,642 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:47:07,642 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:47:07,643 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:47:07,643 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:47:07,644 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:48:16,369 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:48:16,369 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:52:28,160 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:52:28,160 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:52:51,530 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:52:51,731 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:52:51,731 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:52:51,732 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:52:51,732 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:52:51,732 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:52:51,732 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:52:51,732 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:52:51,732 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:52:51,733 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:52:51,733 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:52:51,734 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 12:58:25,364 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 12:58:25,364 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 12:58:53,566 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 12:58:53,693 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 12:58:53,693 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 12:58:53,693 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 12:58:53,693 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 12:58:53,694 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 12:58:53,694 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 12:58:53,694 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 12:58:53,694 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 12:58:53,695 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 12:58:53,695 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 12:58:53,696 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 13:00:53,144 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 13:00:53,145 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 13:01:15,591 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 13:01:15,628 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 13:01:15,628 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 13:01:15,629 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 13:01:15,629 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 13:01:15,629 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 13:01:15,629 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 13:01:15,630 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 13:01:15,630 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 13:01:15,630 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 13:01:15,630 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 13:01:15,631 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 13:03:20,592 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 13:03:20,592 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 13:11:44,372 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 13:11:44,372 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 13:14:08,170 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 13:14:08,334 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 13:14:08,334 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 13:14:08,334 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 13:14:08,334 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 13:14:08,335 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 13:14:08,335 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 13:14:08,335 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 13:14:08,335 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 13:14:08,335 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 13:14:08,335 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 13:14:08,336 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 13:14:52,967 - scheduler_manager - WARNING - Could not cancel reminder d2ddd737-be67-412a-b852-e9dfaed03dc7: 'No job by the id of reminder_d2ddd737-be67-412a-b852-e9dfaed03dc7 was found'
+2025-10-13 13:14:52,967 - __main__ - INFO - Cancelled scheduled job for deleted reminder d2ddd737-be67-412a-b852-e9dfaed03dc7
+2025-10-13 13:17:22,980 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 13:17:22,981 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 13:17:24,296 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 13:17:24,307 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 13:17:24,307 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 13:17:24,308 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 13:17:24,308 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 13:17:24,308 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 13:17:24,308 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 13:17:24,309 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 13:17:24,310 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 13:17:24,310 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 13:17:24,310 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 13:17:24,311 - scheduler_manager - INFO - Rescheduled 5 active reminders
+2025-10-13 18:00:52,636 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 18:00:52,636 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 18:03:24,386 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 18:03:24,386 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 18:03:24,386 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 18:03:24,491 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 18:03:24,491 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 18:03:24,492 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 18:03:24,492 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 18:03:24,492 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 18:03:24,492 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 18:03:24,493 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 18:03:24,493 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 18:03:24,493 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 18:03:24,493 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 18:03:24,495 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-13 18:03:24,495 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-13 18:03:24,632 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-13 18:03:24,632 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 18:03:24,632 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-13 18:03:24,632 - scheduler_manager - ERROR - Health check failed: can't compare offset-naive and offset-aware datetimes
+2025-10-13 18:05:02,140 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 18:05:02,140 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 18:05:24,974 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 18:05:25,100 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 18:05:25,100 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 18:05:25,101 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 18:05:25,101 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 18:05:25,101 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 18:05:25,102 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 18:05:25,102 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 18:05:25,102 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 18:05:25,103 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 18:05:25,103 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 18:05:25,104 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-13 18:05:25,104 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-13 18:05:25,104 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-13 18:05:25,104 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 18:05:25,104 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-13 18:05:25,105 - scheduler_manager - INFO - Health check: 5 valid future jobs
+2025-10-13 18:07:21,678 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 18:07:21,718 - apscheduler.scheduler - INFO - Removed job reminder_5d213ca4-8780-45dd-a131-3d9b7416906b
+2025-10-13 18:07:21,718 - scheduler_manager - INFO - Removed existing job reminder_5d213ca4-8780-45dd-a131-3d9b7416906b
+2025-10-13 18:07:21,718 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 18:07:21,718 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 18:07:21,719 - apscheduler.scheduler - INFO - Removed job reminder_df42f998-a431-49dd-83fd-8ffc52cd225e
+2025-10-13 18:07:21,719 - scheduler_manager - INFO - Removed existing job reminder_df42f998-a431-49dd-83fd-8ffc52cd225e
+2025-10-13 18:07:21,719 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 18:07:21,719 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 18:07:21,721 - apscheduler.scheduler - INFO - Removed job reminder_1f757dab-145e-46bb-95c6-db2c97f73e75
+2025-10-13 18:07:21,721 - scheduler_manager - INFO - Removed existing job reminder_1f757dab-145e-46bb-95c6-db2c97f73e75
+2025-10-13 18:07:21,722 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 18:07:21,722 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 18:07:21,722 - apscheduler.scheduler - INFO - Removed job reminder_b422c824-fb84-4be1-a215-e155ecdb990c
+2025-10-13 18:07:21,722 - scheduler_manager - INFO - Removed existing job reminder_b422c824-fb84-4be1-a215-e155ecdb990c
+2025-10-13 18:07:21,723 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 18:07:21,723 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 18:07:21,723 - apscheduler.scheduler - INFO - Removed job reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7
+2025-10-13 18:07:21,723 - scheduler_manager - INFO - Removed existing job reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7
+2025-10-13 18:07:21,723 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 18:07:21,723 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 18:07:21,725 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-13 18:07:21,725 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-13 18:07:21,726 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-13 18:07:21,726 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 18:07:21,726 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-13 18:07:21,726 - scheduler_manager - INFO - Health check: 5 valid future jobs
+2025-10-13 18:08:01,607 - apscheduler.scheduler - INFO - Added job "Email reminder for 0e575d1d-caee-4cbf-8dc8-05b5c881cfed" to job store "default"
+2025-10-13 18:08:01,608 - scheduler_manager - INFO - Scheduled reminder 0e575d1d-caee-4cbf-8dc8-05b5c881cfed for 2025-10-13 18:15:00 (Job ID: reminder_0e575d1d-caee-4cbf-8dc8-05b5c881cfed)
+2025-10-13 18:15:00,009 - apscheduler.executors.default - INFO - Running job "Email reminder for 0e575d1d-caee-4cbf-8dc8-05b5c881cfed (trigger: date[2025-10-13 18:15:00 IST], next run at: 2025-10-13 18:15:00 IST)" (scheduled at 2025-10-13 18:15:00+05:30)
+2025-10-13 18:15:00,012 - apscheduler.scheduler - INFO - Removed job reminder_0e575d1d-caee-4cbf-8dc8-05b5c881cfed
+2025-10-13 18:15:00,012 - scheduler_manager - INFO - Executing scheduled reminder: 0e575d1d-caee-4cbf-8dc8-05b5c881cfed
+2025-10-13 18:15:00,015 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-13 18:15:00,016 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 18:15:00,063 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com
+2025-10-13 18:15:00,063 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com (Attempt 1/3)
+2025-10-13 18:15:03,738 - scheduler_manager - INFO - Email sent successfully to liblal2018@gmail.com via smtp.gmail.com:587
+2025-10-13 18:15:03,740 - scheduler_manager - INFO - Updated email statistics for smsdfinance@gmail.com
+2025-10-13 18:15:03,763 - scheduler_manager - INFO - Reminder 0e575d1d-caee-4cbf-8dc8-05b5c881cfed sent successfully to liblal2018@gmail.com
+2025-10-13 18:15:03,763 - apscheduler.executors.default - INFO - Job "Email reminder for 0e575d1d-caee-4cbf-8dc8-05b5c881cfed (trigger: date[2025-10-13 18:15:00 IST], next run at: 2025-10-13 18:15:00 IST)" executed successfully
+2025-10-13 18:15:03,764 - scheduler_manager - INFO - Job reminder_0e575d1d-caee-4cbf-8dc8-05b5c881cfed executed successfully at 2025-10-13 18:15:03.764101
+2025-10-13 23:53:25,690 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-13 23:53:25,691 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-13 23:54:06,471 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-13 23:54:06,861 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-13 23:54:06,861 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-13 23:54:06,862 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-13 23:54:06,862 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-13 23:54:06,863 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-13 23:54:06,863 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-13 23:54:06,863 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-13 23:54:06,863 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-13 23:54:06,863 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-13 23:54:06,863 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-13 23:54:06,865 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-13 23:54:06,865 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-13 23:54:06,865 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-13 23:54:06,865 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-13 23:54:06,865 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-13 23:54:06,865 - scheduler_manager - INFO - Health check: 5 valid future jobs
+2025-10-13 23:55:11,673 - apscheduler.scheduler - INFO - Added job "Email reminder for 14005731-2cc7-4516-8435-1ba0e069a89f" to job store "default"
+2025-10-13 23:55:11,674 - scheduler_manager - INFO - Scheduled reminder 14005731-2cc7-4516-8435-1ba0e069a89f for 2025-10-14 00:00:00 (Job ID: reminder_14005731-2cc7-4516-8435-1ba0e069a89f)
+2025-10-14 00:00:00,026 - apscheduler.executors.default - INFO - Running job "Email reminder for 14005731-2cc7-4516-8435-1ba0e069a89f (trigger: date[2025-10-14 00:00:00 IST], next run at: 2025-10-14 00:00:00 IST)" (scheduled at 2025-10-14 00:00:00+05:30)
+2025-10-14 00:00:00,032 - apscheduler.scheduler - INFO - Removed job reminder_14005731-2cc7-4516-8435-1ba0e069a89f
+2025-10-14 00:00:00,036 - scheduler_manager - INFO - Executing scheduled reminder: 14005731-2cc7-4516-8435-1ba0e069a89f
+2025-10-14 00:00:00,038 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-14 00:00:00,038 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-14 00:00:00,088 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com
+2025-10-14 00:00:00,088 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com (Attempt 1/3)
+2025-10-14 00:00:04,045 - scheduler_manager - INFO - Email sent successfully to liblal2018@gmail.com via smtp.gmail.com:587
+2025-10-14 00:00:04,049 - scheduler_manager - INFO - Updated email statistics for smsdfinance@gmail.com
+2025-10-14 00:00:04,086 - scheduler_manager - INFO - Reminder 14005731-2cc7-4516-8435-1ba0e069a89f sent successfully to liblal2018@gmail.com
+2025-10-14 00:00:04,086 - apscheduler.executors.default - INFO - Job "Email reminder for 14005731-2cc7-4516-8435-1ba0e069a89f (trigger: date[2025-10-14 00:00:00 IST], next run at: 2025-10-14 00:00:00 IST)" executed successfully
+2025-10-14 00:00:04,087 - scheduler_manager - INFO - Job reminder_14005731-2cc7-4516-8435-1ba0e069a89f executed successfully at 2025-10-14 00:00:04.087562
+2025-10-14 00:08:10,600 - scheduler_manager - INFO - Detected local deployment - using Asia/Kolkata timezone
+2025-10-14 00:08:10,602 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-14 00:08:10,602 - scheduler_manager - INFO - EmailScheduler initialized and started
+2025-10-14 00:08:31,048 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-14 00:08:31,145 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 09:00:00 as local time
+2025-10-14 00:08:31,145 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-14 00:08:31,145 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-14 00:08:31,146 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:08:31,146 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-14 00:08:31,146 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-14 00:08:31,146 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:08:31,146 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-14 00:08:31,146 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-14 00:08:31,147 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:08:31,147 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-14 00:08:31,147 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-14 00:08:31,147 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:08:31,148 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-14 00:08:31,148 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-14 00:08:31,149 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-14 00:08:31,149 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-14 00:08:31,150 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-14 00:08:31,150 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-14 00:08:31,150 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-14 00:08:31,150 - scheduler_manager - INFO - Health check: 5 valid future jobs
+2025-10-14 00:09:03,593 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 00:15:00 as local time
+2025-10-14 00:09:03,593 - apscheduler.scheduler - INFO - Added job "Email reminder for c72b18ac-8b7d-4847-a523-22d542fe335d" to job store "default"
+2025-10-14 00:09:03,593 - scheduler_manager - INFO - Scheduled reminder c72b18ac-8b7d-4847-a523-22d542fe335d for 2025-10-14 00:15:00 (Job ID: reminder_c72b18ac-8b7d-4847-a523-22d542fe335d)
+2025-10-14 00:15:00,020 - apscheduler.executors.default - INFO - Running job "Email reminder for c72b18ac-8b7d-4847-a523-22d542fe335d (trigger: date[2025-10-14 00:15:00 IST], next run at: 2025-10-14 00:15:00 IST)" (scheduled at 2025-10-14 00:15:00+05:30)
+2025-10-14 00:15:00,023 - apscheduler.scheduler - INFO - Removed job reminder_c72b18ac-8b7d-4847-a523-22d542fe335d
+2025-10-14 00:15:00,024 - scheduler_manager - INFO - Executing scheduled reminder: c72b18ac-8b7d-4847-a523-22d542fe335d
+2025-10-14 00:15:00,032 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-14 00:15:00,032 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-14 00:15:00,103 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com
+2025-10-14 00:15:00,103 - scheduler_manager - INFO - Attempting to send email to liblal2018@gmail.com from smsdfinance@gmail.com (Attempt 1/3)
+2025-10-14 00:15:04,041 - scheduler_manager - INFO - Email sent successfully to liblal2018@gmail.com via smtp.gmail.com:587
+2025-10-14 00:15:04,044 - scheduler_manager - INFO - Updated email statistics for smsdfinance@gmail.com
+2025-10-14 00:15:04,068 - scheduler_manager - INFO - Reminder c72b18ac-8b7d-4847-a523-22d542fe335d sent successfully to liblal2018@gmail.com
+2025-10-14 00:15:04,069 - apscheduler.executors.default - INFO - Job "Email reminder for c72b18ac-8b7d-4847-a523-22d542fe335d (trigger: date[2025-10-14 00:15:00 IST], next run at: 2025-10-14 00:15:00 IST)" executed successfully
+2025-10-14 00:15:04,069 - scheduler_manager - INFO - Job reminder_c72b18ac-8b7d-4847-a523-22d542fe335d executed successfully at 2025-10-14 00:15:04.069267
+2025-10-14 00:30:47,156 - scheduler_manager - INFO - Rescheduling all active reminders...
+2025-10-14 00:30:47,205 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 09:00:00 as local time
+2025-10-14 00:30:47,205 - apscheduler.scheduler - INFO - Removed job reminder_5d213ca4-8780-45dd-a131-3d9b7416906b
+2025-10-14 00:30:47,205 - scheduler_manager - INFO - Removed existing job reminder_5d213ca4-8780-45dd-a131-3d9b7416906b
+2025-10-14 00:30:47,205 - apscheduler.scheduler - INFO - Added job "Email reminder for 5d213ca4-8780-45dd-a131-3d9b7416906b" to job store "default"
+2025-10-14 00:30:47,205 - scheduler_manager - INFO - Scheduled reminder 5d213ca4-8780-45dd-a131-3d9b7416906b for 2025-10-14 09:00:00 (Job ID: reminder_5d213ca4-8780-45dd-a131-3d9b7416906b)
+2025-10-14 00:30:47,206 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:30:47,206 - apscheduler.scheduler - INFO - Removed job reminder_df42f998-a431-49dd-83fd-8ffc52cd225e
+2025-10-14 00:30:47,206 - scheduler_manager - INFO - Removed existing job reminder_df42f998-a431-49dd-83fd-8ffc52cd225e
+2025-10-14 00:30:47,206 - apscheduler.scheduler - INFO - Added job "Email reminder for df42f998-a431-49dd-83fd-8ffc52cd225e" to job store "default"
+2025-10-14 00:30:47,207 - scheduler_manager - INFO - Scheduled reminder df42f998-a431-49dd-83fd-8ffc52cd225e for 2025-10-14 11:30:00 (Job ID: reminder_df42f998-a431-49dd-83fd-8ffc52cd225e)
+2025-10-14 00:30:47,207 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:30:47,207 - apscheduler.scheduler - INFO - Removed job reminder_1f757dab-145e-46bb-95c6-db2c97f73e75
+2025-10-14 00:30:47,207 - scheduler_manager - INFO - Removed existing job reminder_1f757dab-145e-46bb-95c6-db2c97f73e75
+2025-10-14 00:30:47,207 - apscheduler.scheduler - INFO - Added job "Email reminder for 1f757dab-145e-46bb-95c6-db2c97f73e75" to job store "default"
+2025-10-14 00:30:47,207 - scheduler_manager - INFO - Scheduled reminder 1f757dab-145e-46bb-95c6-db2c97f73e75 for 2025-10-14 11:30:00 (Job ID: reminder_1f757dab-145e-46bb-95c6-db2c97f73e75)
+2025-10-14 00:30:47,208 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:30:47,208 - apscheduler.scheduler - INFO - Removed job reminder_b422c824-fb84-4be1-a215-e155ecdb990c
+2025-10-14 00:30:47,208 - scheduler_manager - INFO - Removed existing job reminder_b422c824-fb84-4be1-a215-e155ecdb990c
+2025-10-14 00:30:47,208 - apscheduler.scheduler - INFO - Added job "Email reminder for b422c824-fb84-4be1-a215-e155ecdb990c" to job store "default"
+2025-10-14 00:30:47,208 - scheduler_manager - INFO - Scheduled reminder b422c824-fb84-4be1-a215-e155ecdb990c for 2025-10-14 11:30:00 (Job ID: reminder_b422c824-fb84-4be1-a215-e155ecdb990c)
+2025-10-14 00:30:47,208 - scheduler_manager - INFO - Local deployment: Using 2025-10-14 11:30:00 as local time
+2025-10-14 00:30:47,208 - apscheduler.scheduler - INFO - Removed job reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7
+2025-10-14 00:30:47,208 - scheduler_manager - INFO - Removed existing job reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7
+2025-10-14 00:30:47,209 - apscheduler.scheduler - INFO - Added job "Email reminder for 7d06e83f-4ddb-41ec-a924-31e64523c0a7" to job store "default"
+2025-10-14 00:30:47,209 - scheduler_manager - INFO - Scheduled reminder 7d06e83f-4ddb-41ec-a924-31e64523c0a7 for 2025-10-14 11:30:00 (Job ID: reminder_7d06e83f-4ddb-41ec-a924-31e64523c0a7)
+2025-10-14 00:30:47,210 - scheduler_manager - INFO - Rescheduled 5 active reminders, 0 failed
+2025-10-14 00:30:47,210 - scheduler_manager - INFO - Performing scheduler health check...
+2025-10-14 00:30:47,210 - scheduler_manager - WARNING - Failed to decode password: 'utf-8' codec can't decode byte 0xbc in position 1: invalid start byte, using as-is
+2025-10-14 00:30:47,210 - scheduler_manager - INFO - Loaded email config from admin management: smsdfinance@gmail.com
+2025-10-14 00:30:47,210 - scheduler_manager - INFO - Health check: 5 jobs scheduled, scheduler running: True
+2025-10-14 00:30:47,211 - scheduler_manager - INFO - Health check: 5 valid future jobs
